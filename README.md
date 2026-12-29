@@ -1,4 +1,4 @@
-# Hi there 👋
+## Hi there 👋
 
 I'm Jason. I work on Core Infra at [Scale](https://scale.com).
 
