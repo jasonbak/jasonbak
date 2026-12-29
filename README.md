@@ -4,4 +4,4 @@ I'm Jason. I work on Core Infra at [Scale](https://scale.com).
 
 Previously, I was a Senior Software Engineer at HubSpot, where I built AWS cost optimization and attribution systems. I also studied statistics and machine learning at Carnegie Mellon University.
 
-In my free time, you'll find me [playing tennis](https://app.utrsports.net/profiles/3496988), practicing yoga, or [taking photos](https://jasonbak.co/prints.html).
+In my free time, you can find me [playing tennis](https://app.utrsports.net/profiles/3496988), practicing yoga, or [taking photos](https://jasonbak.co/prints.html).
