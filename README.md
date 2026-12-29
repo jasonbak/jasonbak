@@ -1,3 +1,5 @@
+# Hi there 👋
+
 I'm Jason. I work on Core Infra at [Scale](https://scale.com).
 
 Previously, I was a Senior Software Engineer at HubSpot, where I built AWS cost optimization and attribution systems. I also studied statistics and machine learning at Carnegie Mellon University.
